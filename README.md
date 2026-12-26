@@ -6,8 +6,8 @@ Web Developer and Data Scientist
 
 * 🌍  I'm based in Yogyakarta
 * ✉️  You can contact me at [muhadiahmad71@gmail.com](mailto:muhadiahmad71@gmail.com)
-* 🚀  I'm currently working on [CV Duta Technology](http://www.google.com/maps/place/CV+Duta+Technology/data=!4m2!3m1!1s0x0:0x818362c9519fed58?sa=X&ved=1t:2428&ictx=111)
-* 🧠  I'm currently learning Next.JS and Nest.JS
+* 🚀  I once worked at [CV Duta Technology](http://www.google.com/maps/place/CV+Duta+Technology/data=!4m2!3m1!1s0x0:0x818362c9519fed58?sa=X&ved=1t:2428&ictx=111)
+* 🧠  I'm currently learning Vue JS/Nuxt and Golang
 * 👥  I'm looking to collaborate on Web Development
 
 ### Skills
